@@ -5,7 +5,7 @@ category: Energy
 pubDate: 2026-11-30
 cover: /images/uploads/government-funding-for-clean-energy.png
 tags: []
-featured: false
+featured: true
 draft: false
 ---
 # **CFDs in Energy**
