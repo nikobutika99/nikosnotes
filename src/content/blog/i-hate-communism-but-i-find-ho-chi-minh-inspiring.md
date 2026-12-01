@@ -1,5 +1,5 @@
 ---
-title: I am not big fan of communism, but I Find Ho Chi Minh Inspiring
+title: I am not a big fan of communism, but I Find Ho Chi Minh Inspiring
 description: Ho was built different
 category: Other
 pubDate: 2026-11-16
